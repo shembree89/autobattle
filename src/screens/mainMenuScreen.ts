@@ -67,7 +67,7 @@ export class MainMenuScreen implements Screen {
 
     const crest = document.createElement('div');
     crest.className = 'title-paper-header';
-    crest.innerHTML = `<h1 class="menu-game-title pencil-heading">${GAME_TITLE}</h1>`;
+    crest.innerHTML = `<h1 class="menu-game-title pencil-heading">poopy mcpoopersons super pissful game</h1>`;
     sheetCol.appendChild(crest);
 
     const diffSection = document.createElement('div');
